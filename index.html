@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Demo</title>
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="mx-auto bg-[#060B28]">
+        <section id="nav-bar">
+            <nav class="text-white">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center h-16">
+                        <div class="flex items-center space-x-2">
+                            <img src="./assets/images/nav-logo.png" alt="Logo" class="">
+                        </div>
+                        <div class="hidden md:flex space-x-4 lg:space-x-8">
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Home</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">About</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Features</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Pricing</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Blog</a>
+                        </div>
+                        <button
+                            class="hidden md:block border border-[#282D45] px-4 py-2 rounded-full sm:px-4 sm:py-2 sm:text-sm hover:bg-[#7214FF] transition text-sm lg:text-base">
+                            Get a demo
+                        </button>
+                        <button id="mobile-menu-button" class="md:hidden">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="mobile-menu" class="mobile-menu md:hidden">
+                        <div class="flex flex-col space-y-4 py-4">
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Home</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">About</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Features</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Pricing</a>
+                            <a href="#" class="text-[#8F9BB7] hover:text-[#ffffff] transition">Blog</a>
+                            <a
+                                class="border border-[#282D45] px-4 py-2 rounded-full sm:px-4 sm:py-2 sm:text-sm hover:bg-[#7214FF] transition text-center">
+                                Get a demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+
+        <section id="hero" class="min-h-screen text-white pt-8 sm:pt-16 lg:pt-24">
+            <div class="container px-4 sm:px-6 lg:px-8 mx-auto">
+                <div class="text-center">
+                    <h1 class="hero-heading text-lg sm:text-2xl md:text-4xl lg:text-6xl font-bold text-transparent bg-clip-text 
+                    bg-gradient-to-b from-[#F6F6F7] to-[#F6F6F7]/50
+                    leading-tight sm:leading-snug lg:leading-normal">
+                        A CRM dashboard for engineering teams
+                    </h1>
+                    <p class="text-gray-300 mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg max-w-3xl mx-auto px-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum eveniet quasi necessitatibus
+                        molestiae et ut cursus mi.
+                    </p>
+
+                    <div class="mt-8 sm:mt-12 flex flex-col sm:flex-row justify-center gap-4 px-4">
+                        <button
+                            class="w-full sm:w-auto border border-[#282D45] px-6 py-3 rounded-full hover:bg-[#7214FF] transition text-sm sm:text-base">
+                            Get a demo
+                        </button>
+                        <button
+                            class="w-full sm:w-auto border border-[#282D45] px-6 py-3 rounded-full hover:bg-[#7214FF] transition text-sm sm:text-base">
+                            View pricing
+                        </button>
+                    </div>
+                </div>
+                <div class="mt-8 sm:mt-12 lg:mt-14 px-4 sm:px-6 lg:px-0">
+                    <img src="./assets/images/hero-image.jpg" alt="Dashboard"
+                        class="rounded-lg sm:rounded-xl shadow-lg sm:shadow-xl w-[70%] mx-auto">
+                </div>
+            </div>
+        </section>
+
+        <section class="banner max-w-6xl mx-auto py-8 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+            <div class="container mx-auto">
+                <div class="flex flex-col lg:flex-row gap-6 lg:gap-8">
+                    <div class="lg:w-2/3">
+                        <h2 class="text-responsive text-3xl sm:text-4xl lg:text-5xl font-bold text-transparent bg-clip-text 
+                        bg-gradient-to-b from-[#F6F6F7] to-[#7E808F]
+                        leading-tight sm:leading-snug lg:leading-normal">
+                            Powerful features to help you manage all your needs
+                        </h2>
+                    </div>
+                    <div class="lg:w-1/3">
+                        <p class="text-[#8F9BB7] text-sm sm:text-base lg:text-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur vel mollitia
+                            accusantium eius consectetur ipsam!
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="mt-8 sm:mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 owl-carousel">
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/group.png" alt="" class="w-10 h-10 sm:w-auto sm:h-auto">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">User information</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/coordination.png" alt="" class="w-10 h-10 sm:w-12 sm:h-12">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">Deal tracking</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/icon.png" alt="" class="w-10 h-10 sm:w-12 sm:h-12">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">Pipeline management</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/icon-one.png" alt="" class="w-10 h-10 sm:w-12 sm:h-12">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">Reporting dashboard</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/group-two.png" alt="" class="w-10 h-10 sm:w-12 sm:h-12">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">Meeting scheduling</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-[#0E1330] rounded-lg sm:rounded-xl p-4 sm:p-6 border border-[#282D45] hover:shadow-lg transition">
+                        <div class="mb-3 sm:mb-4">
+                            <img src="./assets/images/group-three.png" alt="" class="w-10 h-10 sm:w-12 sm:h-12">
+                        </div>
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl mb-2">Email trackinng</h3>
+                        <p class="text-[#8F9BB7] text-sm sm:text-base leading-relaxed">
+                            Lorem ipsum dolor sit amet consectetur. Turpis tristique nulla posuere et amet arcu dictum
+                            ultricies convallis.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="essential" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-24">
+                <h2 class="section-heading text-xl sm:text-2xl lg:text-4xl font-bold text-transparent bg-clip-text 
+                bg-gradient-to-b from-[#F6F6F7] to-[#7E808F]">
+                    Essential apps that protect your
+                </h2>
+                <h2 class="mt-2 text-2xl sm:text-xl lg:text-4xl font-bold text-transparent bg-clip-text 
+                bg-gradient-to-b from-[#F6F6F7] to-[#7E808F]">
+                    <i class="fa-solid fa-envelope"></i> Email,
+                    <i class="fa-solid fa-calendar"></i> Calendar,
+                    <i class="fa-solid fa-file"></i> Files,
+                    <i class="fa-solid fa-file"></i> Documents
+                </h2>
+            </div>
+
+
+            <div
+                class="colour-gradient flex p-6 sm:p-8 lg:p-10 border border-[#282D45] rounded-lg sm:rounded-xl mb-8 sm:mb-12 lg:mb-16 flex-responsive">
+                <div class="w-responsive lg:w-1/2 py-4 sm:py-8 lg:py-16">
+                    <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-[#F6F6F7]">End-to-end encrypted inbox and
+                        messages</h3>
+                    <p class="text-gray-400 mt-4 sm:mt-6 text-sm sm:text-base">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita repellat quasi quod
+                        reiciendis? Amet saepe, aliquam at tempore fugit.
+                    </p>
+                    <button
+                        class="mt-4 sm:mt-6 px-4 sm:px-6 py-2 sm:py-3 text-white bg-[#282D45] rounded-full hover:bg-[#7214FF] transition text-sm sm:text-base">
+                        Learn More
+                    </button>
+                </div>
+                <div class="w-responsive lg:w-1/2 mt-6 lg:mt-0">
+                    <img src="./assets/images/image-four.png" alt="" class="rounded-lg sm:rounded-xl shadow-lg">
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-stretch gap-4 sm:gap-6">
+                <div
+                    class="flex flex-col p-4 sm:p-6 border border-[#282D45] w-full lg:w-2/5 rounded-lg colour-gradient">
+                    <img src="./assets/images/image-wrapper.png" alt="" class="rounded-lg shadow-lg">
+                    <h3 class="text-lg sm:text-xl lg:text-2xl text-white font-semibold mt-4">Mobile Applications</h3>
+                    <p class="text-gray-600 mt-2 text-sm sm:text-base">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+                </div>
+
+                <div
+                    class="flex flex-col p-4 sm:p-6 border border-[#282D45] w-full lg:w-3/5 rounded-lg colour-gradient-file mt-6 lg:mt-0">
+                    <h3 class="text-lg sm:text-xl lg:text-2xl text-white font-semibold">Upload, share, and preview any
+                        file</h3>
+                    <p class="text-gray-600 mt-2 text-sm sm:text-base">
+                        Tellus et adipiscing sit sit mauris pharetra bibendum.
+                    </p>
+                    <img src="./assets/images/image-wrapper-one.png" alt="" class="mt-4 rounded-lg shadow-lg">
+                </div>
+            </div>
+
+            <div class="flex flex-row sm:flex-row sm:justify-center gap-4 mt-8 sm:mt-12 lg:mt-16 ">
+                <button
+                    class="w-full sm:w-auto text-[#ffffff]  border border-[#282D45] px-6 py-2 rounded-full hover:bg-[#7214FF] transition text-sm sm:text-base">
+                    Get started
+                </button>
+                <button
+                    class="w-full sm:w-auto text-[#ffffff]  border border-[#282D45] px-6 py-2 rounded-full hover:bg-[#7214FF] transition text-sm sm:text-base">
+                    Browse all features
+                </button>
+            </div>
+
+            <section id="features" class="container max-w-6xl my-8 sm:my-12 lg:my-16">
+                <div
+                    class="border border-[#282D45] rounded-lg bg-gradient-to-br from-[#07132C] via-[#32cafd49] to-[#7214ff54] p-4 sm:p-6">
+                    <div class="flex flex-col lg:flex-row items-stretch gap-6">
+                        <div class="space-y-4 sm:space-y-6 w-full lg:w-1/2 p-4 sm:p-6">
+                            <h1
+                                class="text-xl sm:text-2xl lg:text-3xl bg-gradient-to-b from-[#F6F6F7] to-[#7E808F] bg-clip-text text-transparent font-semibold">
+                                Transparent, audited,<br>& open source
+                            </h1>
+                            <p class="text-gray-400 text-sm sm:text-base">
+                                Lorem ipsum dolor sit amet consectetur. Nulla quisque scelerisque eget quis, Eu amet
+                                amet au interdum.
+                            </p>
+                            <button
+                                class="px-4 sm:px-6 py-2 sm:py-3 text-white rounded-full bg-[#282D45] hover:bg-[#7214FF] transition text-sm sm:text-base">
+                                Browse all feature
+                            </button>
+                        </div>
+                        <div class="w-full lg:w-1/2 mt-6 lg:mt-0">
+                            <img src="./assets/images/image-six.png" alt="" class="rounded-lg shadow-lg">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col lg:flex-row items-stretch gap-6 mt-6">
+                        <div class="bg-black/40 p-4 sm:p-6 rounded-lg w-full lg:w-1/2">
+                            <h4 class="text-lg sm:text-xl font-semibold text-white">Product Mail</h4>
+                            <p class="text-gray-500 mt-2 text-sm sm:text-base">Lorem, ipsum dolor sit amet consectetur
+                                adipisicing elit.</p>
+                            <img src="./assets/images/image-five.png" alt="" class="mt-4 rounded-lg">
+                        </div>
+                        <div class="bg-black/40 p-4 sm:p-6 rounded-lg w-full lg:w-1/2 mt-6 lg:mt-0">
+                            <h4 class="text-lg sm:text-xl font-semibold text-white">Product UI</h4>
+                            <p class="text-gray-500 mt-2 text-sm sm:text-base">Lorem ipsum, dolor sit amet consectetur
+                                adipisicing elit.</p>
+                            <img src="./assets/images/image-wrapper-two.png" alt="" class="mt-4 rounded-lg">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="clients-review" class="container max-w-6xl my-8 sm:my-12 lg:my-16">
+                <div class="text-center">
+                    <h2
+                        class="text-xl sm:text-2xl lg:text-3xl bg-gradient-to-b from-[#F6F6F7] to-[#7E808F] bg-clip-text text-transparent font-semibold ">
+                        What our clients say</h2>
+                    <p class="text-gray-500 mt-2 sm:mt-4 text-sm sm:text-base max-w-2xl mx-auto">
+                        Rmet facilisi arcu odio urna aenean erat. Pellentesque in vitae lobortis orci tincidunt
+                        facilisis.
+                    </p>
+                </div>
+                <div class="mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 owl-carousel">
+                    <div class="bg-black/90 rounded-lg p-4 sm:p-6">
+                        <img src="./assets/images/inner-container.png" alt="">
+                        <p class="text-gray-300 mt-4 text-sm sm:text-base">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit sequi quaerat.
+                        </p>
+                    </div>
+
+                    <div class="bg-black/90 rounded-lg p-4 sm:p-6">
+                        <img src="./assets/images/inner-container-one.png" alt="">
+                        <p class="text-gray-300 mt-4 text-sm sm:text-base">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit sequi quaerat.
+                        </p>
+                    </div>
+
+                    <div class="bg-black/90 rounded-lg p-4 sm:p-6">
+                        <img src="./assets/images/inner-container-two.png" alt="">
+                        <p class="text-gray-300 mt-4 text-sm sm:text-base">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit sequi quaerat.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="certificate" class="py-12 sm:py-16 lg:py-24 px-4 sm:px-6">
+                <div class="relative w-full rounded-xl sm:rounded-2xl lg:rounded-3xl 
+                bg-gradient-to-br from-white/5 to-white/10 
+                border border-white/10 backdrop-blur-md 
+                p-6 sm:p-8 lg:p-16 text-center overflow-hidden">
+                    <img src="./assets/images/bg-image.png" alt=""
+                        class="absolute inset-0 w-full h-full object-cover opacity-100">
+
+                    <div class="absolute inset-0 bg-[#060B28]/60"></div>
+                    <div class="relative z-10">
+                        <img src="./assets/images/logo.png" alt=""
+                            class="mx-auto mb-4 sm:mb-6 lg:mb-8 w-12 sm:w-14 lg:w-16">
+                        <h2 class="text-xl sm:text-2xl lg:text-4xl font-semibold text-white mb-4">
+                            Join the community
+                        </h2>
+                        <p
+                            class="text-gray-500 max-w-xl mx-auto mb-6 sm:mb-8 lg:mb-10 text-sm sm:text-base leading-relaxed">
+                            Join our 400,000+ person community and contribute to a more private and decentralized
+                            internet.
+                        </p>
+                        <a href="#"
+                            class="inline-block px-4 border-[1.2px] border-[#282D45] sm:px-6 lg:px-7 py-2 sm:py-3 text-white rounded-full text-sm sm:text-base lg:text-lg font-medium hover:bg-indigo-600 transition">
+                            Join Discord
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col sm:flex-row justify-between items-center py-8 sm:py-12 lg:py-16">
+                    <h1 class="text-2xl sm:text-3xl lg:text-5xl font-semibold text-gray-400 mb-4 sm:mb-0">Product in the
+                        news</h1>
+                    <button
+                        class="text-white rounded-full border-[1.2px] border-[#282D45] px-4 sm:px-6 py-2 sm:py-3 bg-[#15193485] hover:bg-[#6211e0] transition text-sm sm:text-base">
+                        Browse all news
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 owl-carousel">
+
+                    <div class="border border-[#282D45] rounded-lg bg-black/30 p-4">
+                        <img src="./assets/images/blog-image.png" alt="" class="rounded-lg w-full h-48 object-cover">
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl my-3 sm:my-4">Product Mail is taking on Gmail by
+                            betting on privacy</h3>
+                        <p class="text-gray-500 text-sm sm:text-base">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        </p>
+                        <hr class="my-3 sm:my-4 border border-[#282D45]">
+                        <div class="flex justify-between items-center">
+                            <p class="text-[#8F9BB7] text-sm">February 8, 2023</p>
+                            <a href="" class="text-white text-sm sm:text-base">Read more <i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="border border-[#282D45] rounded-lg bg-black/30 p-4">
+                        <img src="./assets/images/blog-image-one.png" alt="" class="rounded-lg w-full h-48 object-cover">
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl my-3 sm:my-4">Wants You To Sign Out Of Google
+                            Workspace Forever</h3>
+                        <p class="text-gray-500 text-sm sm:text-base">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        </p>
+                        <hr class="my-3 sm:my-4 border border-[#282D45]">
+                        <div class="flex justify-between items-center">
+                            <p class="text-[#8F9BB7] text-sm">February 8, 2023</p>
+                            <a href="" class="text-white text-sm sm:text-base">Read more <i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="border border-[#282D45] rounded-lg bg-black/30 p-4">
+                        <img src="./assets/images/blog-image-two.png" alt="" class="rounded-lg w-full h-48 object-cover">
+                        <h3 class="text-[#F6F6F7] text-lg sm:text-xl my-3 sm:my-4">The Best Email Encryption Services
+                            for 2023</h3>
+                        <p class="text-gray-500 text-sm sm:text-base">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        </p>
+                        <hr class="my-3 sm:my-4 border border-[#282D45]">
+                        <div class="flex justify-between items-center">
+                            <p class="text-[#8F9BB7] text-sm">February 8, 2023</p>
+                            <a href="" class="text-white text-sm sm:text-base">Read more <i
+                                    class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="w-full mt-8 sm:mt-12 lg:mt-16 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-7xl mx-auto
+                                          flex flex-col md:flex-row 
+                                          gap-14 md:gap-20 lg:gap-28">
+
+                    <div class="w-full md:w-auto ">
+                        <div class="text-2xl font-semibold mb-6 flex items-center gap-2">
+                            <img src="./assets/images/nav-logo.png" alt="">
+                        </div>
+
+                        <div class="bg-[#0E1330] p-6 rounded-xl w-full max-w-xs border border-[#282D45]">
+                            <h3 class="text-[#F6F6F7] text-lg font-semibold mb-4">Subscribe to our newsletter</h3>
+
+                            <input class="w-full px-4 py-3 rounded-full bg-[#0A0E1F]
+                                             placeholder-[#47507A] border border-[#282D45]"
+                                placeholder="Enter your email" />
+
+                            <button class="mt-4 w-full py-3 bg-purple-600 
+                                             rounded-full text-white font-medium
+                                             transition-all duration-300 
+                                             hover:bg-[#7214FF]">
+                                Subscribe
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <div class="flex flex-col gap-2 text text-[#8F9BB7]">
+                        <h4 class=" mb-3">Pages</h4>
+                        <a class="text-[#8F9BB7]">Home</a>
+                        <a class="text-[#8F9BB7]">About</a>
+                        <a class="text-[#8F9BB7]">Contact</a>
+                        <a class="text-[#8F9BB7]">Blog</a>
+                        <a class="text-[#8F9BB7]">Blog post</a>
+                        <a class="text-[#8F9BB7]">Pricing</a>
+                        <a class="text-[#8F9BB7]">Pricing single</a>
+                    </div>
+
+
+                    <div class="flex flex-col  text-[#8F9BB7] gap-2">
+                        <h4 class="text-[#8F9BB7] mb-3">Features</h4>
+                        <a class="text-[#8F9BB7]">Careers</a>
+                        <a class="text-[#8F9BB7]">Careers single</a>
+                        <a class="text-[#8F9BB7]">Request a demo</a>
+                        <a class="text-[#8F9BB7]">Login</a>
+                        <a class="text-[#8F9BB7]">Sign Up</a>
+                    </div>
+
+
+                    <div class="flex flex-col gap-2">
+                        <h4 class=" mb-3 text-[#8F9BB7]">Utility Pages</h4>
+                        <a class="text-[#8F9BB7]">Style guide</a>
+                        <a class="text-[#8F9BB7]">Password protected</a>
+                        <a class="text-[#8F9BB7]">404 Not found</a>
+                        <a class="text-[#8F9BB7]">Licenses</a>
+                        <a class="text-[#8F9BB7]">Changelog</a>
+                    </div>
+
+                </div>
+
+                <div class="border-t border-[#282D45] mt-8 sm:mt-12 sm:pt-8"></div>
+
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm text-slate-500 py-3 sm:py-0">
+                    <p class="text-[#8F9BB7] text-center sm:text-left text-xs sm:text-sm">
+                        Copyright © Product | Designed by
+                        <span class="text-[#F6F6F7] font-medium">Webocean LTD</span>
+                        – Powered by <span class="text-[#f6f6f7]">Webflow</span>
+                    </p>
+
+                    <div class="flex items-center gap-2 sm:gap-4">
+                        <a href="#"
+                            class="text-[#8F9BB7] hover:text-white transition border border-[#282D45] rounded-lg px-2 py-1">
+                            <i class="fab fa-facebook-f text-xs sm:text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="text-[#8F9BB7] hover:text-white transition border border-[#282D45] rounded-lg px-2 py-1">
+                            <i class="fab fa-twitter text-xs sm:text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="text-[#8F9BB7] hover:text-white transition border border-[#282D45] rounded-lg px-2 py-1">
+                            <i class="fab fa-linkedin-in text-xs sm:text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="text-[#8F9BB7] hover:text-white transition border border-[#282D45] rounded-lg px-2 py-1">
+                            <i class="fab fa-instagram text-xs sm:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </section>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+        <script>
+            document.getElementById('mobile-menu-button').addEventListener('click', function () {
+                document.getElementById('mobile-menu').classList.toggle('active');
+            });
+
+
+            $(document).ready(function () {
+                if (window.innerWidth < 768) {
+                    $('.owl-carousel').owlCarousel({
+                        items: 1,
+                        margin: 16,
+                        loop: true,
+                        autoplay: true,
+                        autoplayTimeout: 3000,
+                        dots: true,
+                        responsive: {
+                            0: {
+                                items: 1
+                            },
+                            640: {
+                                items: 2
+                            }
+                        }
+                    });
+                }
+            });
+
+            $(window).resize(function () {
+                if (window.innerWidth >= 768) {
+                    $('.owl-carousel').trigger('destroy.owl.carousel');
+                }
+            });
+        </script>
+    </body>
+
+</html>
